@@ -17,5 +17,12 @@
 // var a=12
 // console.log(a*a)
 
-var a="hloo"
-console.log(typeof a)
+// var a="hloo"
+// console.log(typeof a)
+
+var a=21;
+if(a>18){
+    console.log("18+")
+}
+else
+    console.log("18-")
