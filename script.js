@@ -12,4 +12,7 @@
 // console.log(a+b)
 // console.log(`${a}${b}`);
 
-console.error("this is the error message ")
+// console.error("this is the error message ")
+
+// var a=12
+// console.log(a*a)
