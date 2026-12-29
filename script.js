@@ -48,7 +48,10 @@
 // var a=true;
 // console.log(typeof a)
 
-var a=28;
-var b="shiv"
-var c= true;
-console.log(a,b,c)
+// var a=28;
+// var b="shiv"
+// var c= true;
+// console.log(a,b,c)
+
+var a
+console.log(a)
