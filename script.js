@@ -30,5 +30,8 @@
 
 // console.log(100/0)
 
-let a=10;
-console.log(a);
+// let a=10;
+// console.log(a);
+
+const pi =Math.PI;
+console.log(pi);
