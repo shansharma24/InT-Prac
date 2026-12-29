@@ -61,3 +61,11 @@
 // console.log(a) // can't assign value to constant variable
 
 // for(let a=1;a<51;a++) console.log(a)
+
+// var a=1;
+// sum=0;
+// while(a<11){
+//     sum=sum+a;
+//     a++;
+// }
+// console.log(sum)
