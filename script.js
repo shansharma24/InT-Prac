@@ -69,3 +69,8 @@
 //     a++;
 // }
 // console.log(sum)
+
+// let str="javascript";    //for of loop
+// for(let character of str){
+//     console.log(character)
+// }
