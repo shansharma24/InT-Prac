@@ -42,5 +42,8 @@
 
 // console.log(typeof (null)) // object alwaysss
 
-var a="25";
+// var a="25";
+// console.log(typeof a)
+
+var a=true;
 console.log(typeof a)
