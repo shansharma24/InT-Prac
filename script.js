@@ -53,5 +53,9 @@
 // var c= true;
 // console.log(a,b,c)
 
-var a
-console.log(a)
+// var a
+// console.log(typeof a) //undefined
+
+const a=[1,2,3,4,5]
+a=[2,3,45,5,6]
+console.log(a) // can't assign value to constant variable
