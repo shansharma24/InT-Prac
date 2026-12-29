@@ -56,6 +56,8 @@
 // var a
 // console.log(typeof a) //undefined
 
-const a=[1,2,3,4,5]
-a=[2,3,45,5,6]
-console.log(a) // can't assign value to constant variable
+// const a=[1,2,3,4,5]
+// a=[2,3,45,5,6]
+// console.log(a) // can't assign value to constant variable
+
+// for(let a=1;a<51;a++) console.log(a)
