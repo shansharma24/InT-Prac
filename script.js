@@ -2,5 +2,9 @@
 // var a = 45*2-10 ;
 // console.log(a)
 // console.log(45*2-10)
-const newdate=new Date();
-console.log(newdate)
+// const newdate=new Date();
+// console.log(newdate)
+
+var a="shan "
+var b="sharma"
+console.log(a+b)
