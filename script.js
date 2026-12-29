@@ -29,3 +29,6 @@
 // console.log(a>18?"18+": "18-")
 
 // console.log(100/0)
+
+let a=10;
+console.log(a);
