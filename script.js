@@ -20,9 +20,12 @@
 // var a="hloo"
 // console.log(typeof a)
 
-var a=21;
-if(a>18){
-    console.log("18+")
-}
-else
-    console.log("18-")
+// var a=21;
+// if(a>18){
+//     console.log("18+")
+// }
+// else
+//     console.log("18-")
+// console.log(a>18?"18+": "18-")
+
+// console.log(100/0)
