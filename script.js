@@ -1,1 +1,4 @@
-console.log("hello me ", "i want to buy a merecedes benz");
+// console.log("hello me ", "i want to buy a merecedes benz");
+var a = 45*2-10 ;
+console.log(a)
+console.log(45*2-10)
