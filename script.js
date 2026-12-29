@@ -16,3 +16,6 @@
 
 // var a=12
 // console.log(a*a)
+
+var a="hloo"
+console.log(typeof a)
