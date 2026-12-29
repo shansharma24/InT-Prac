@@ -36,6 +36,8 @@
 // const pi =Math.PI;
 // console.log(pi);
 
-let a=10;
- a=29;
- console.log(a);
+// let a=10;
+//  a=29;
+//  console.log(a);
+
+console.log(typeof (null))
