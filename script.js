@@ -79,3 +79,10 @@
 //     if (a%2==0){}
 //     else console.log(a)
 // }
+
+// let a=5;
+// do{
+// console.log(a)
+// a--;
+// }
+// while(a>0)
